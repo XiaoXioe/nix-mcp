@@ -9,7 +9,7 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "server-memory";
-  version = "2.2.2";
+  version = "2.2.3";
 
   src =
     runCommand "server-memory-src"
@@ -20,7 +20,7 @@ stdenv.mkDerivation (finalAttrs: {
         ];
         outputHashAlgo = "sha256";
         outputHashMode = "recursive";
-        outputHash = "sha256-dFmNxksyvm2PpmFAolO0+03nDvW+sC8A9b8KJEWAt0M=";
+        outputHash = "sha256-B19YTtqT024wkn8JNXZceykZzXckZPsjtotNx4mI7qE=";
       }
       ''
         export HOME=$TMPDIR
