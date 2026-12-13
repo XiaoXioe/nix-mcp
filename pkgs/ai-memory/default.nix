@@ -8,16 +8,16 @@
 
 let
   pname = "ai-memory";
-  version = "3.7.4";
+  version = "3.7.5";
 
   sources = {
     x86_64-linux = {
       url = "https://github.com/akitaonrails/ai-memory/releases/download/v${version}/ai-memory-linux-x86_64.tar.gz";
-      hash = "sha256-ReKZNPnCX4oJ9aYtCpDjOlS7YPL4AOXqROR3j1YOJ90=";
+      hash = "sha256-6VebBFyQN276hTsG7kYZiU1CjivefwnoOviYZRNW13o=";
     };
     aarch64-linux = {
       url = "https://github.com/akitaonrails/ai-memory/releases/download/v${version}/ai-memory-linux-aarch64.tar.gz";
-      hash = "sha256-cDwDoD4/NHsMw1tPe5DZkPeb//lcD6JLOlLKWRn+g88=";
+      hash = "sha256-XpNNGNyr25lsynufmDFf/5dlZSLX7il7AK8KAocpS5c=";
     };
   };
 
@@ -25,7 +25,7 @@ let
 
   hooksSrc = fetchurl {
     url = "https://github.com/akitaonrails/ai-memory/releases/download/v${version}/ai-memory-hooks.tar.gz";
-    hash = "sha256-5NUEalotVt35wcqcQpXn6/uAaWL0gxy+21icInGqC34=";
+    hash = "sha256-KdutPdVmpjbsoD13DsZ5627PFjn5HGFDLkADI1OT7Vs=";
   };
 in
 stdenv.mkDerivation {
