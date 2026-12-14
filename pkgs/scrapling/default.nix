@@ -10,7 +10,7 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "scrapling";
-  version = "0.5.3";
+  version = "0.5.4";
 
   src =
     runCommand "${finalAttrs.pname}-src"
@@ -21,7 +21,7 @@ stdenv.mkDerivation (finalAttrs: {
         ];
         outputHashAlgo = "sha256";
         outputHashMode = "recursive";
-        outputHash = "sha256-qdndigA0nPc1TGCkcChfP9Y5yAX6udTA3UfMrbpj9Ow=";
+        outputHash = "sha256-KXIFy8e26qmSWC5Woqze25cEWyD3wCw5EpD3+H2pZVI=";
       }
       ''
         export HOME=$TMPDIR
