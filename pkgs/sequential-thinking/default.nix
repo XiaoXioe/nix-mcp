@@ -9,7 +9,7 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "sequential-thinking";
-  version = "2.2.1";
+  version = "2.2.2";
 
   src =
     runCommand "sequential-thinking-src"
@@ -20,7 +20,7 @@ stdenv.mkDerivation (finalAttrs: {
         ];
         outputHashAlgo = "sha256";
         outputHashMode = "recursive";
-        outputHash = "sha256-GcN+KW8WsI5V1rx2w0aCE/nQ4qGVxB2g6MTVOQ+HXug=";
+        outputHash = "sha256-xa8wQqeB5mo6MKX39TNb3bOvg7CU2nfj/32jSCaFcjc=";
       }
       ''
         export HOME=$TMPDIR
