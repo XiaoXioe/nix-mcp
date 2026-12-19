@@ -9,7 +9,7 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "github-mcp-server";
-  version = "2.3.0";
+  version = "2.4.1";
 
   src =
     runCommand "${finalAttrs.pname}-src"
@@ -20,7 +20,7 @@ stdenv.mkDerivation (finalAttrs: {
         ];
         outputHashAlgo = "sha256";
         outputHashMode = "recursive";
-        outputHash = "sha256-JIz/O3eA4deZuLIQHG1rcjg5gp3wNQz2ZXfaRjatA7Y=";
+        outputHash = "sha256-xGQeQmIaAyetnVXAFysIcCnw3WirBX4eohmdalGtx5A=";
       }
       ''
         export HOME=$TMPDIR
