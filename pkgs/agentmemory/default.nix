@@ -9,7 +9,7 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "agentmemory";
-  version = "0.9.39";
+  version = "0.9.40";
 
   src =
     runCommand "agentmemory-src"
@@ -20,7 +20,7 @@ stdenv.mkDerivation (finalAttrs: {
         ];
         outputHashAlgo = "sha256";
         outputHashMode = "recursive";
-        outputHash = "sha256-KQ5SeRcTowr0rEKoN5qJ+B1YIKRtLcq+qJqLs8EMFLk=";
+        outputHash = "sha256-s701CASix9uD7y10ZAADwZLGUzSt4wDWIBRRt9CEqpo=";
       }
       ''
         export HOME=$TMPDIR
